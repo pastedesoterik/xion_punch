@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>시온 때리기</title>
+    <script defer src="main.js"></script>
+    <link rel="stylesheet" href="main.css">
+</head>
+<body>
+    <section class="stat">
+        <h4>눈물 : <span id="tears"></h4>
+        <h4>팬 횟수 : <span id="punch_num"></span></h4>
+        <h4>주먹 강도 : <span id="punch_power"></span></h4>
+        <h4 id="party_stat"><span id="party_click_stat"></span></h4>
+    </section>
+
+    <section class="clickable">
+        <section class="xion">
+            <img id="xion" src="sprite/xion_idle.gif">
+        </section>
+
+        <section class="shop">
+            <button id="power_upgrade">더 강하게 때리기 <br><span id="power_upgrade_price"></span></button>
+            <button id="critical_upgrade">삐끗하게 때릴 확률(현재:<span id="critical_chance"></span>%) <br><span id="critical_chance_price"></span></button>
+            <button id="party_click_upgrade">존나팰시간 클릭 수 <br><span id="party_click_upgrade_price"></span></button>
+            <button id="party_multiple_upgrade">존나팰시간 배수(현재:X<span id="party_multiple"></span>) <br><span id="party_multiple_upgrade_price"></span></button>
+        </section>
+
+        <section class="hitbox">
+
+        </section>
+
+
+    </section>
+</body>
+</html>
